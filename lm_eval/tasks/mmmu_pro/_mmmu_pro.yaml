@@ -1,0 +1,10 @@
+group: mmmu_pro_val
+task:
+  - mmmu_pro_val_standard_4
+  - mmmu_pro_val_standard_10
+aggregate_metric_list:
+  - metric: acc
+    aggregation: mean
+    weight_by_size: true
+metadata:
+  version: 0.0

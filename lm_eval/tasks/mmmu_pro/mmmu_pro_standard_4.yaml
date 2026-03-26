@@ -1,0 +1,4 @@
+task: mmmu_pro_val_standard_4
+include: _template_yaml
+task_alias: Standard (4 options)
+dataset_name: standard (4 options)
